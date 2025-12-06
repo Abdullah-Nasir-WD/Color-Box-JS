@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Color Box</title>
+</head>
+<body>
+    
+    <h1>Pick the color and enjoy..!</h1>
+
+    <!-- Color list start -->
+
+    <div id="set-buttons">
+
+        <div class="color">
+            <div onclick="selectColor(this, 'red')" style="background-color: #ff0000;">Red</div>
+            <div onclick="selectColor(this, 'yellow')" style="background-color: #ffff00;">Yellow</div>
+            <div onclick="selectColor(this, 'green')" style="background-color: #008000;">Green</div>
+            <div onclick="selectColor(this, 'blue')" style="background-color: #0000ff;">Blue</div>
+            <div onclick="selectColor(this, 'silver')" style="background-color: #c0c0c0;">silver</div>
+        </div>
+
+        <div class="color">
+            <div onclick="selectColor(this, 'brown')" style="background-color: #a52a2a;">Brown</div>
+            <div onclick="selectColor(this, 'purple')" style="background-color: #800080;">Purple</div>
+            <div onclick="selectColor(this, 'pink')" style="background-color: #ffc0cb;">Pink</div>
+            <div onclick="selectColor(this, 'aqua')" style="background-color: #00ffff;">Aqua</div>
+            <div onclick="selectColor(this, 'goldenrod')" style="background-color: goldenrod;">goldenrod</div>
+        </div>
+        
+    </div>
+
+    <!-- Color list end -->
+
+    <!-- Box list start -->
+
+    <div class="boxes">
+
+        <div onclick="changeColor(this)" class="one"></div>
+        <div onclick="changeColor(this)" class="two"></div>
+        <div onclick="changeColor(this)" class="three"></div>
+        <div onclick="changeColor(this)" class="four"></div>
+        <div onclick="changeColor(this)" class="five"></div>
+        <div onclick="changeColor(this)" class="six"></div>
+        <div onclick="changeColor(this)" class="seven"></div>
+        <div onclick="changeColor(this)" class="eight"></div>
+        <div onclick="changeColor(this)" class="nine"></div>
+        <div onclick="changeColor(this)" class="ten"></div>
+
+    </div>
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
